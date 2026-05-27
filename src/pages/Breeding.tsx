@@ -63,8 +63,7 @@ function Breeding() {
       <h1>Pokémon Breeding Calculator</h1>
 
       <p>
-        Select two Pokémon to check if they can breed based on shared egg
-        groups.
+        Select two Pokémon to check if they can breed
       </p>
 
       <div className="breeding-card">
