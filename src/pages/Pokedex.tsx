@@ -22,7 +22,7 @@ function Pokedex() {
     <section>
       <div className="page-header">
         <h1>Pokédex</h1>
-        <p>Search through the original 151 Pokémon.</p>
+        <p>The original 151 Pokémon.</p>
       </div>
 
       <input

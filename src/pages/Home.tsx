@@ -5,7 +5,7 @@ function Home() {
 <section className="hero">
   <h1>Welcome to the Pokédex</h1>
   <p>
-    Search Pokémon, view their stats, and check breeding compatibility.
+    Search Pokémon, View in depth details, and check breeding results.
   </p>
 
   <Link className="button" to="/pokedex">
@@ -13,7 +13,7 @@ function Home() {
   </Link>
 
   <Link className="button" to="/breeding">
-    Try Breeding Calculator
+    Breeding Calculator
   </Link>
 </section>
   );

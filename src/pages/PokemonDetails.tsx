@@ -100,22 +100,15 @@ function PokemonDetails() {
 
           <h3>Stats</h3>
 
-          <div className="stats-list">
-            {pokemon.stats.map((item) => (
-              <div className="stat-row" key={item.stat.name}>
-                <span className="stat-name">{item.stat.name}</span>
+            <h3>Stats</h3>
 
-                <div className="stat-bar-background">
-                  <div
-                    className="stat-bar-fill"
-                    style={{ width: `${Math.min(item.base_stat, 100)}%` }}
-                  ></div>
-                </div>
-
-                <span className="stat-number">{item.base_stat}</span>
-              </div>
-            ))}
-          </div>
+            <ul>
+              {pokemon.stats.map((item) => (
+                <li key={item.stat.name}>
+                  <strong>{item.stat.name}:</strong> {item.base_stat}
+                </li>
+              ))}
+            </ul>
         </div>
       </div>
     </section>
